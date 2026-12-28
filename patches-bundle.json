@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-12-28T02:07:49",
+  "description": "## 1.0.0 (2026-12-28)\n\n### ✨ New Features\n\n* Patches for the Dev build of Sync for Reddit ([14d1997](https://github.com/0ctobot/sync-dev-patches/commit/14d1997ac0e198c0a86a2af860440322284cd0a9))",
+  "download_url": "https://github.com/0ctobot/sync-dev-patches/releases/download/v1.0.0/patches-1.0.0.mpp",
+  "signature_download_url": "",
+  "version": "1.0.0"
+}
