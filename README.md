@@ -1,129 +1,86 @@
-# HK Morphe Patches
+# 0ctobot Sync Dev Patches
 
-Some Morphe patches for apps I use.
+Patches for one app only: the **Dev build of Sync for Reddit**, final release.
+
+| App | Package | Version |
+| :-- | :-- | :-- |
+| Sync for Reddit Dev | `com.laurencedawson.reddit_sync.dev` | `v23.06.30-13:39` (version code 23033) |
+
+The regular and Pro builds of the same version are the same code under a different obfuscation
+mapping. The class, method and resource names used here are the Dev build's, so these patches do not
+fit the other two builds; use the original projects credited below for those.
+
+Built for use with [Morphe](https://morphe.software) (patcher 2.3.0).
 
 ## Patches list
 
 <!-- PATCHES_START -->
-> **[v1.10.0](https://github.com/humzakh/HK-Morphe-Patches/releases/tag/v1.10.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;35 patches total
-<details>
-<summary>📦 Niagara Launcher&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
-<br>
-
-**🎯 Supported versions:**
-
-| 1.16.34 |
-| :---: |
-
-| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
-|----------|----------------|-----------|
-| [Apple WeatherKit](#apple-weatherkit) | Fetches weather from Apple WeatherKit in place of Niagara's weather service. Requires a WeatherKit key. | • Team ID<br>• Key ID<br>• Services ID<br>• Private key |
-
-</details>
-
-<details>
-<summary>📦 Sync for Reddit&nbsp;&nbsp;•&nbsp;&nbsp;11 patches</summary>
-<br>
-
-**🎯 Supported versions:**
-
-| v23.06.30-13:39 |
-| :---: |
-
-| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
-|----------|----------------|-----------|
-| [Fix "Other Discussions"](#fix-other-discussions) | Fixes the "Other Discussions" feature. |  |
-| [Fix "Restore Comment"](#fix-restore-comment) | Fixes the "Restore Comment" feature (requires Sync Ultra) by fetching from an alternative API. Also includes UI changes to make this feature more accessible. |  |
-| [Fix Image Post Selftext](#fix-image-post-selftext) | Fixes selftext in image posts to properly render Markdown. |  |
-| [Fix Reddit Video Links](#fix-reddit-video-links) | Fixes reddit video links (reddit.com/link/.../video) so they open in the native video player. |  |
-| [Fix imgur links](#fix-imgur-links) | Fixes imgur.com/a/ links to properly display in the image viewer. |  |
-| [Fix inline images](#fix-inline-images) | Fixes images in text posts showing as plain links instead of rendering inline. Also adds captions below the images where applicable. |  |
-| [Fix r/random](#fix-r-random) | Restores random subreddit functionality by fetching from an alternative API. |  |
-| [Hacker News Feed](#hacker-news-feed) | Integrates Hacker News (news.ycombinator.com) into Reddit Sync as a custom feed. |  |
-| [Predictive back gesture (Reddit Sync)](#predictive-back-gesture-reddit-sync) | Enables the predictive back gesture with fixes for Reddit Sync. |  |
-| [Spoof client](#spoof-client) | Restores functionality of the app by using custom client ID (default included). | • OAuth client ID<br>• Redirect URI<br>• User agent |
-| [Unlock Sync Ultra](#unlock-sync-ultra) | Unlocks Sync Ultra Lifetime. |  |
-
-</details>
-
-<details>
-<summary>📦 Sync for Reddit Pro&nbsp;&nbsp;•&nbsp;&nbsp;11 patches</summary>
-<br>
-
-**🎯 Supported versions:**
-
-| v23.06.30-13:39 |
-| :---: |
-
-| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
-|----------|----------------|-----------|
-| [Fix "Other Discussions"](#fix-other-discussions) | Fixes the "Other Discussions" feature. |  |
-| [Fix "Restore Comment"](#fix-restore-comment) | Fixes the "Restore Comment" feature (requires Sync Ultra) by fetching from an alternative API. Also includes UI changes to make this feature more accessible. |  |
-| [Fix Image Post Selftext](#fix-image-post-selftext) | Fixes selftext in image posts to properly render Markdown. |  |
-| [Fix Reddit Video Links](#fix-reddit-video-links) | Fixes reddit video links (reddit.com/link/.../video) so they open in the native video player. |  |
-| [Fix imgur links](#fix-imgur-links) | Fixes imgur.com/a/ links to properly display in the image viewer. |  |
-| [Fix inline images](#fix-inline-images) | Fixes images in text posts showing as plain links instead of rendering inline. Also adds captions below the images where applicable. |  |
-| [Fix r/random](#fix-r-random) | Restores random subreddit functionality by fetching from an alternative API. |  |
-| [Hacker News Feed](#hacker-news-feed) | Integrates Hacker News (news.ycombinator.com) into Reddit Sync as a custom feed. |  |
-| [Predictive back gesture (Reddit Sync)](#predictive-back-gesture-reddit-sync) | Enables the predictive back gesture with fixes for Reddit Sync. |  |
-| [Spoof client](#spoof-client) | Restores functionality of the app by using custom client ID (default included). | • OAuth client ID<br>• Redirect URI<br>• User agent |
-| [Unlock Sync Ultra](#unlock-sync-ultra) | Unlocks Sync Ultra Lifetime. |  |
-
-</details>
-
-<details>
-<summary>📦 Sync for Reddit Dev&nbsp;&nbsp;•&nbsp;&nbsp;11 patches</summary>
-<br>
-
-**🎯 Supported versions:**
-
-| v23.06.30-13:39 |
-| :---: |
-
-| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
-|----------|----------------|-----------|
-| [Fix "Other Discussions"](#fix-other-discussions) | Fixes the "Other Discussions" feature. |  |
-| [Fix "Restore Comment"](#fix-restore-comment) | Fixes the "Restore Comment" feature (requires Sync Ultra) by fetching from an alternative API. Also includes UI changes to make this feature more accessible. |  |
-| [Fix Image Post Selftext](#fix-image-post-selftext) | Fixes selftext in image posts to properly render Markdown. |  |
-| [Fix Reddit Video Links](#fix-reddit-video-links) | Fixes reddit video links (reddit.com/link/.../video) so they open in the native video player. |  |
-| [Fix imgur links](#fix-imgur-links) | Fixes imgur.com/a/ links to properly display in the image viewer. |  |
-| [Fix inline images](#fix-inline-images) | Fixes images in text posts showing as plain links instead of rendering inline. Also adds captions below the images where applicable. |  |
-| [Fix r/random](#fix-r-random) | Restores random subreddit functionality by fetching from an alternative API. |  |
-| [Hacker News Feed](#hacker-news-feed) | Integrates Hacker News (news.ycombinator.com) into Reddit Sync as a custom feed. |  |
-| [Predictive back gesture (Reddit Sync)](#predictive-back-gesture-reddit-sync) | Enables the predictive back gesture with fixes for Reddit Sync. |  |
-| [Spoof client](#spoof-client) | Restores functionality of the app by using custom client ID (default included). | • OAuth client ID<br>• Redirect URI<br>• User agent |
-| [Unlock Sync Ultra](#unlock-sync-ultra) | Unlocks Sync Ultra Lifetime. |  |
-
-</details>
-
-<details>
-<summary>🌐 Universal&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
-<br>
-
-| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
-|----------|----------------|-----------|
-| [Predictive back gesture](#predictive-back-gesture) | Enables the predictive back gesture introduced in Android 13. |  |
-
-</details>
-
+| Patch | What it does | Default | From |
+| :-- | :-- | :-: | :-- |
+| Spoof client | Restores functionality of the app by using a custom Reddit client ID. | on | HK |
+| Unlock Sync Ultra | Unlocks Sync Ultra Lifetime. | on | HK |
+| Fix "Restore Comment" | Fixes the "Restore Comment" feature (requires Sync Ultra) by fetching from an alternative API, with UI changes that make it easier to reach. | on | HK |
+| Fix "Other Discussions" | Fixes the "Other Discussions" feature. | on | HK |
+| Fix Image Post Selftext | Fixes selftext in image posts to properly render Markdown. | on | HK |
+| Fix imgur links | Fixes imgur.com/a/ links to properly display in the image viewer. | on | HK |
+| Fix inline images | Fixes images in text posts showing as plain links instead of rendering inline, and adds captions below them where applicable. | on | HK |
+| Fix r/random | Restores random subreddit functionality by fetching from an alternative API. | on | HK |
+| Fix Reddit Video Links | Fixes Reddit video links (reddit.com/link/.../video) so they open in the native video player. | on | HK |
+| Predictive back gesture | Enables the Android 13 predictive back gesture, except in the activities of Sync it breaks. | on | HK |
+| Fix load more comments | Fixes "Error loading more comments": the missing comments are loaded from /comments, since Reddit blocked /api/morechildren. | on | trulow |
+| Fix Reddit galleries | Fixes "Could not load gallery": galleries are loaded from /comments, since Reddit blocked /api/info. | on | trulow |
+| Fix Redgifs API | Fixes "Error connecting to Redgifs". | on | trulow |
+| Disable Sync for Lemmy sheet | Stops the sheet at launch that announces the shutdown and asks you to sign up to Sync for Lemmy. | on | new |
+| Hide broken link previews | Stops the empty website preview cards under links, whose pictures came from Sync's own server that is now offline. Previews of YouTube videos are kept. | on | new |
+| Disable Firebase Analytics | Stops the app's analytics from starting. Needed if you hide the app from Google Play services (see below). | off | new |
 <!-- PATCHES_END -->
 
-#### How to use these patches
+### Hiding the app from Google Play services
 
-Click here to add these patches to Morphe: https://morphe.software/add-source?github=humzakh/HK-Morphe-Patches
+If an app-hiding tool (Hide My Applist and similar) hides Sync from Google Play services, the app's
+Firebase Analytics crashes it at launch with `Unknown calling package name`. Turn on
+**Disable Firebase Analytics** when patching if you hide the app that way.
 
-Or manually add this repository url as a patch source in Morphe: https://github.com/humzakh/HK-Morphe-Patches
+## How to use
 
-### Contributing
+Build the bundle (below) or take `patches-<version>.mpp` from a release, copy it to the phone and add
+it in Morphe Manager as a local patch file. Then patch your own copy of the Sync Dev APK.
 
-Thank you for considering contributing to HK Morphe Patches.
-You can find the contribution guidelines [here](CONTRIBUTING.md).
+With the desktop CLI:
 
-### Building
+```
+java -jar morphe-desktop-<version>-all.jar patch -p patches-<version>.mpp -o sync-dev-patched.apk sync-dev.apk
+```
 
-To build HK Morphe Patches,
-you can follow the [Morphe documentation](https://github.com/MorpheApp/morphe-documentation).
+## Building
+
+Needs JDK 21, the Android SDK (platform 36, build-tools 36) and a GitHub token with `read:packages`
+for the Morphe Gradle plugin, as `gpr.user` / `gpr.key` in `~/.gradle/gradle.properties`.
+
+```
+./gradlew :patches:buildAndroid
+```
+
+The bundle is written to `patches/build/libs/patches-<version>.mpp`.
+
+## Credits
+
+This repository is an adaptation, for the Sync Dev build, of other people's work:
+
+- **[humzakh/HK-Morphe-Patches](https://github.com/humzakh/HK-Morphe-Patches)** v1.10.0. The patches
+  marked "HK" above and the project layout. Changed here: obfuscated names and resource IDs rewritten
+  for the Dev build; the Hacker News feed and the patches for other apps left out.
+- **[trulow/sync-reddit-fixes](https://github.com/trulow/sync-reddit-fixes)** v1.2.0. The patches
+  marked "trulow" above, themselves ported from
+  [notBrian2/revanced-rif-fixes](https://github.com/notBrian2/revanced-rif-fixes) and building on
+  [wchill/patcheddit](https://github.com/wchill/patcheddit). Changed here: declared for the Dev build.
+- **[wchill/patcheddit](https://github.com/wchill/patcheddit)**. The ideas for "Disable Sync for Lemmy
+  sheet" and "Hide broken link previews" come from its patches of the same purpose; both are written
+  anew here, and the second keeps YouTube previews instead of removing all of them.
+
+Adapted for Sync Dev by 0ctobot.
 
 ## License
 
-HK Morphe Patches are licensed under the [GNU General Public License v3.0](LICENSE)
+Licensed under the [GNU General Public License v3.0](LICENSE), with the additional terms of the
+original projects in [NOTICE](NOTICE).

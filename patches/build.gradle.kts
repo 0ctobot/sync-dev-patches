@@ -1,13 +1,13 @@
-group = "app.humzakh"
+group = "io.github.octobot"
 
 patches {
     about {
-        name = "HK Morphe Patches"
-        description = "Patches for apps I like"
-        source = "git@github.com:humzakh/HK-Morphe-Patches.git"
-        author = "humzakh"
+        name = "0ctobot Sync Dev Patches"
+        description = "Patches for the Dev build of Sync for Reddit"
+        source = "git@github.com:0ctobot/sync-dev-patches.git"
+        author = "0ctobot"
         contact = "na"
-        website = "https://github.com/humzakh/HK-Morphe-Patches"
+        website = "https://github.com/0ctobot/sync-dev-patches"
         license = "GPLv3"
     }
 }

@@ -1,4 +1,4 @@
-rootProject.name = "morphe-patches-template"
+rootProject.name = "sync-dev-patches"
 
 pluginManagement {
     repositories {
@@ -20,6 +20,5 @@ plugins {
     id("app.morphe.patches") version "2.1.0"
 }
 
-include(":extensions:syncforreddit")
-include(":extensions:syncforreddit:stubs")
-include(":extensions:niagara")
+include(":extensions:syncdev")
+include(":extensions:syncdev:stubs")
