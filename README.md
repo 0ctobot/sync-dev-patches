@@ -52,6 +52,9 @@ With the desktop CLI:
 java -jar morphe-desktop-<version>-all.jar patch -p patches-<version>.mpp -o sync-dev-patched.apk sync-dev.apk
 ```
 
+Morphe Manager shows a picture only for a source added by its repository address, not for a local
+file. For such a source it uses `patches-bundle.png`, the file next to `patches-bundle.json`.
+
 ## Building
 
 Needs JDK 21, the Android SDK (platform 36, build-tools 36) and a GitHub token with `read:packages`
