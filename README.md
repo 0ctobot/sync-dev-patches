@@ -48,6 +48,9 @@ Built for use with [Morphe](https://morphe.software) (patcher 2.3.0).
 
 <!-- PATCHES_END -->
 
+All patches are selected by default except **Disable Firebase Analytics**. The table above is
+regenerated at each release; where each patch comes from is listed under [Credits](#credits).
+
 ### Hiding the app from Google Play services
 
 If an app-hiding tool (Hide My Applist and similar) hides Sync from Google Play services, the app's
